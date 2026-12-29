@@ -161,6 +161,7 @@ const COINGECKO_IDS: Record<string, string> = {
   AXS: 'axie-infinity', APE: 'apecoin', FTM: 'fantom', ONE: 'harmony',
   KAVA: 'kava', ROSE: 'oasis-network', ZEC: 'zcash', XMR: 'monero',
   DASH: 'dash', ETC: 'ethereum-classic', BCH: 'bitcoin-cash', BSV: 'bitcoin-cash-sv',
+  XNO: 'nano',
 };
 
 // CoinGecko currency map (fiat tickers it supports)
@@ -264,6 +265,7 @@ async function coincapRate(from: string, to: string): Promise<number> {
     LINK: 'chainlink', UNI: 'uniswap', ATOM: 'cosmos', XLM: 'stellar',
     MATIC: 'polygon', SHIB: 'shiba-inu', TRX: 'tron', TON: 'toncoin',
     BCH: 'bitcoin-cash', ETC: 'ethereum-classic', XMR: 'monero', ZEC: 'zcash',
+    XNO: 'nano',
   };
 
   // CoinCap returns prices in USD, so we get both prices in USD and divide
