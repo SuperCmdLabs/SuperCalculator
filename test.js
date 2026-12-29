@@ -815,6 +815,8 @@ t('shib to usd', 'crypto', 'SHIB to USD');
 t('bnb to usd', 'crypto', 'BNB to USD');
 t('usdt to usd', 'crypto', 'USDT to USD');
 t('usdc to usd', 'crypto', 'USDC to USD');
+t('xno to usd', 'crypto', 'XNO (Nano) to USD');
+t('100 xno to usd', 'crypto', '100 XNO to USD');
 
 // ═══════════════════════════════════════════════
 // 48. CRYPTO - USD to Crypto (reverse)
@@ -825,6 +827,7 @@ t('100 usd to eth', 'crypto', '100 USD to ETH');
 t('50 usd to sol', 'crypto', '50 USD to SOL');
 t('100 usd to xrp', 'crypto', '100 USD to XRP');
 t('10 usd to doge', 'crypto', '10 USD to DOGE');
+t('10 usd to xno', 'crypto', '10 USD to XNO');
 
 // ═══════════════════════════════════════════════
 // 49. CRYPTO - To Non-USD Fiat

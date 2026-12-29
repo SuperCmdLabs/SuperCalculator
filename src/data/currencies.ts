@@ -94,7 +94,7 @@ export const CRYPTO_CURRENCIES: Record<string, string> = {
   AXS: 'Axie Infinity', GMT: 'STEPN', APE: 'ApeCoin',
   FTM: 'Fantom', ONE: 'Harmony', KAVA: 'Kava', ROSE: 'Oasis',
   ZEC: 'Zcash', XMR: 'Monero', DASH: 'Dash', ETC: 'Ethereum Classic',
-  BCH: 'Bitcoin Cash', BSV: 'Bitcoin SV',
+  BCH: 'Bitcoin Cash', BSV: 'Bitcoin SV', XNO: 'Nano',
 };
 
 /** Crypto aliases → ticker */
@@ -122,6 +122,7 @@ export const CRYPTO_ALIASES: Record<string, string> = {
   toncoin: 'TON', ton: 'TON',
   'bitcoin cash': 'BCH', bch: 'BCH',
   'ethereum classic': 'ETC', etc: 'ETC',
+  xno: 'XNO',
 };
 
 export function resolveFiat(token: string): string | null {
